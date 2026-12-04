@@ -1,0 +1,11 @@
+{
+  "supported": {
+    "answer": "Customers can request a refund within 30 days of purchase."
+  },
+  "unsupported": {
+    "answer": "Customers can request a refund within 90 days of purchase."
+  },
+  "partial": {
+    "answer": "Refunds are processed within 5 business days after approval."
+  }
+}
